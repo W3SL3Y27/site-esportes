@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Basquete</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .login-container{
+            width: 350px;
+            margin: 100px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,.2);
+            text-align: center;
+        }
+
+        .login-container h2{
+            border: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        .login-container input{
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .login-container button{
+            width: 100%;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Basquete</h1>
+    </header>
+
+    <div class="login-container">
+        <h2>Entrar</h2>
+
+        <input type="text" id="usuario" placeholder="Usuário">
+
+        <input type="password" id="senha" placeholder="Senha">
+
+        <button onclick="login()">Entrar</button>
+
+        <p id="msg"></p>
+    </div>
+
+    <script>
+        function login(){
+            const usuario = document.getElementById("usuario").value;
+            const senha = document.getElementById("senha").value;
+
+            if(usuario === "pedro" && senha === "123"){
+                window.location.href = "inicio.html";
+            }else{
+                document.getElementById("msg").textContent = "Usuário ou senha incorretos!";
+            }
+        }
+    </script>
+
+</body>
+</html>
